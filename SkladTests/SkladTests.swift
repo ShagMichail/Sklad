@@ -1,0 +1,17 @@
+//
+//  SkladTests.swift
+//  SkladTests
+//
+//  Created by Михаил Шаговитов on 15.11.2024.
+//
+
+import Testing
+@testable import Sklad
+
+struct SkladTests {
+
+    @Test func example() async throws {
+        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
+    }
+
+}
